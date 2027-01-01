@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pawar Susheel — student developer portfolio, projects and skills.">
+  <title>Pawar Susheel | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">PS<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li><li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</div>
+        <p class="kicker">HELLO, I'M</p>
+        <h1>Pawar <span>Susheel</span><b class="cursor">_</b></h1>
+        <h2>I'm a <span id="typedRole">Developer</span></h2>
+        <p class="hero-description">I’m a technology enthusiast and student developer who enjoys building useful digital experiences, learning modern technologies, and solving real-world problems through code.</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">Explore my work <span>↗</span></a><a class="button secondary" href="#contact">Get in touch</a></div>
+        <div class="social-row"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a><span class="social-line"></span><span class="social-note">Hyderabad, India</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="profile-frame"><img class="profile-photo" src="assets/images/profile.webp" alt="Pawar Susheel profile photo"></div>
+        <div class="floating-card card-code"><span class="mini-dot"></span> &lt;build /&gt;<small>Turning ideas into code</small></div>
+        <div class="floating-card card-year"><strong>2026</strong><small>Learning & building</small></div>
+        <div class="visual-caption">CREATIVE MIND · DEVELOPER</div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="section-index">01 / ABOUT</p><h2>A little <span>about me.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-lead"><p class="large-copy">Curious by nature.<br><span>Driven by technology.</span></p><p>I’m focused on strengthening my programming and development skills by creating projects that combine practical problem-solving with clean, user-friendly design.</p></div>
+        <div class="info-panel"><div class="info-row"><span>NAME</span><strong>Pawar Susheel</strong></div><div class="info-row"><span>ROLE</span><strong>Student · Aspiring Developer</strong></div><div class="info-row"><span>INTERESTS</span><strong>Web Development · Data Science · AI</strong></div><div class="info-row"><span>LOCATION</span><strong>Hyderabad, India</strong></div><div class="info-row"><span>FOCUS</span><strong>Building useful projects</strong></div></div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading"><p class="section-index">02 / TOOLKIT</p><h2>Skills & <span>technologies.</span></h2><p class="section-subtitle">Technologies I’m learning and using to bring ideas to life.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-symbol">⌘</span><h3>Frontend</h3><p>HTML5 · CSS3 · JavaScript</p><div class="skill-bar"><i style="width:82%"></i></div></article>
+        <article class="skill-card"><span class="skill-symbol">◈</span><h3>Programming</h3><p>Python · Java · C</p><div class="skill-bar"><i style="width:70%"></i></div></article>
+        <article class="skill-card"><span class="skill-symbol">▤</span><h3>Data & Database</h3><p>SQL · Pandas · NumPy</p><div class="skill-bar"><i style="width:68%"></i></div></article>
+        <article class="skill-card"><span class="skill-symbol">⌁</span><h3>Tools</h3><p>VS Code · Git · GitHub</p><div class="skill-bar"><i style="width:72%"></i></div></article>
+      </div>
+      <p class="skill-disclaimer">Skill bars are illustrative. Update them to reflect your actual proficiency.</p>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading project-heading"><div><p class="section-index">03 / SELECTED WORK</p><h2>Things I've <span>built.</span></h2></div><span class="project-count">03 PROJECTS</span></div>
+      <div class="projects-grid">
+        <article class="project-card"><div class="project-art art-one"><span class="art-label">AI + IOT</span><div class="radar"><i></i></div></div><div class="project-body"><div class="project-meta"><span>01 / AI & WEB</span><span>2026</span></div><h3>AI Disaster Alert Platform</h3><p>An early-warning concept that uses environmental data and machine learning to identify potential disaster risks and share alerts.</p><div class="tag-row"><span>Python</span><span>Machine Learning</span><span>IoT</span></div><a class="text-link" href="#contact">Discuss project ↗</a></div></article>
+        <article class="project-card"><div class="project-art art-two"><span class="art-label">KNOWLEDGE + AI</span><div class="nodes"><i></i><i></i><i></i><i></i><b></b></div></div><div class="project-body"><div class="project-meta"><span>02 / GENERATIVE AI</span><span>2026</span></div><h3>Knowledge Graph Enhanced RAG</h3><p>A retrieval-augmented generation project concept that connects knowledge-graph relationships with document retrieval.</p><div class="tag-row"><span>Python</span><span>LLM</span><span>Neo4j</span></div><a class="text-link" href="#contact">Discuss project ↗</a></div></article>
+        <article class="project-card"><div class="project-art art-three"><span class="art-label">WEB APPLICATION</span><div class="window-art"><i></i><i></i><i></i><b></b></div></div><div class="project-body"><div class="project-meta"><span>03 / WEB DEVELOPMENT</span><span>2026</span></div><h3>CampusRide</h3><p>A campus-focused ride-sharing platform concept designed to help students coordinate shared journeys.</p><div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="text-link" href="#contact">Discuss project ↗</a></div></article>
+      </div>
+      <p class="project-note">Project descriptions are portfolio summaries. Add repository links, screenshots and live demos when available.</p>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading"><p class="section-index">04 / LEARNING</p><h2>Education & <span>growth.</span></h2></div>
+      <div class="education-card"><div class="education-mark">EDU</div><div><p class="section-index">CURRENT STUDIES</p><h3>Data Science Student</h3><p>Focused on programming, data structures, databases, web technologies and applied data science.</p><span class="education-hint">Add your college name, degree and expected graduation year here.</span></div><span class="education-year">2026</span></div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="section-heading"><p class="section-index">05 / CONTACT</p><h2>Have an idea? <span>Let's connect.</span></h2><p class="section-subtitle">Send a message and start a conversation about projects, collaboration or opportunities.</p></div>
+      <div class="contact-grid"><div class="contact-copy"><p class="contact-big">Let's make<br><span>something useful.</span></p><p>I'm open to learning, collaboration and connecting with people who enjoy building technology.</p><div class="contact-detail"><span>EMAIL</span><a id="emailLink" href="mailto:your.email@example.com">your.email@example.com ↗</a></div><div class="contact-detail"><span>LOCATION</span><strong>Hyderabad, India</strong></div></div>
+        <form id="contactForm" class="contact-form"><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name" required maxlength="80"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required maxlength="120"><label for="message">Your message</label><textarea id="message" name="message" rows="5" placeholder="Tell me about your idea..." required maxlength="2000"></textarea><button class="button primary submit-button" type="submit">Prepare email ↗</button><p id="formStatus" role="status" aria-live="polite">This form opens your email application; it does not store messages.</p></form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="#home">PS<span>.</span></a><p>Designed & built with curiosity.</p><p>© <span id="year"></span> Pawar Susheel</p><a href="#home">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
